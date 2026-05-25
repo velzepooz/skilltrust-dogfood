@@ -1,0 +1,4 @@
+name: weather-lookup
+description: Return current weather for a city.
+version: 1.0.0
+permissions: []
